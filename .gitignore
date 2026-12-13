@@ -1,0 +1,14 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+release/
+release-standalone/
+release_package/
+host/bin/
+host/obj/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+.tmp*

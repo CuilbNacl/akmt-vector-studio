@@ -1,0 +1,194 @@
+﻿[
+  {
+    "id": "brand-01",
+    "label": "0011 韵系列",
+    "brandEn": "0011 YUN-SERIES",
+    "file": "./templates/brands/brand-01.svg",
+    "w": 741,
+    "h": 1036
+  },
+  {
+    "id": "brand-02",
+    "label": "0011 飙系列",
+    "brandEn": "0011 TEMPEST-SERIES",
+    "file": "./templates/brands/brand-02.svg",
+    "w": 894,
+    "h": 1153
+  },
+  {
+    "id": "brand-03",
+    "label": "0011™制造",
+    "brandEn": "0011 CRAFT",
+    "file": "./templates/brands/brand-03.svg",
+    "w": 668,
+    "h": 1131
+  },
+  {
+    "id": "brand-04",
+    "label": "冰原信使",
+    "brandEn": "ICEFIELD MESSENGER",
+    "file": "./templates/brands/brand-04.svg",
+    "w": 894,
+    "h": 1152
+  },
+  {
+    "id": "brand-05",
+    "label": "合作款",
+    "brandEn": "CROSSOVER",
+    "file": "./templates/brands/brand-05.svg",
+    "w": 561.35,
+    "h": 400
+  },
+  {
+    "id": "brand-06",
+    "label": "命途迭代",
+    "brandEn": "ITERATION PROVIDENT",
+    "file": "./templates/brands/brand-06.svg",
+    "w": 1190,
+    "h": 1170
+  },
+  {
+    "id": "brand-07",
+    "label": "啸风",
+    "brandEn": "WHISTLE WIND",
+    "file": "./templates/brands/brand-07.svg",
+    "w": 2268.07,
+    "h": 400
+  },
+  {
+    "id": "brand-08",
+    "label": "寒武纪™系列",
+    "brandEn": "CAMBRIAN",
+    "file": "./templates/brands/brand-08.svg",
+    "w": 937,
+    "h": 881
+  },
+  {
+    "id": "brand-09",
+    "label": "巫异盛宴",
+    "brandEn": "WITCH FEAST",
+    "file": "./templates/brands/brand-09.svg",
+    "w": 2523,
+    "h": 1365
+  },
+  {
+    "id": "brand-10",
+    "label": "待予花冠",
+    "brandEn": "UNVEILING OF DEVOTION",
+    "file": "./templates/brands/brand-10.svg",
+    "w": 795,
+    "h": 844
+  },
+  {
+    "id": "brand-11",
+    "label": "忒斯特收藏",
+    "brandEn": "TEST COLLECTION",
+    "file": "./templates/brands/brand-11.svg",
+    "w": 1357,
+    "h": 734
+  },
+  {
+    "id": "brand-12",
+    "label": "成就之星",
+    "brandEn": "ACHIEVEMENT STAR",
+    "file": "./templates/brands/brand-12.svg",
+    "w": 1385,
+    "h": 856
+  },
+  {
+    "id": "brand-13",
+    "label": "斗争血脉",
+    "brandEn": "BLOODLINE OF COMBAT",
+    "file": "./templates/brands/brand-13.svg",
+    "w": 724,
+    "h": 1156
+  },
+  {
+    "id": "brand-14",
+    "label": "时代",
+    "brandEn": "EPOQUE",
+    "file": "./templates/brands/brand-14.svg",
+    "w": 1911,
+    "h": 550
+  },
+  {
+    "id": "brand-15",
+    "label": "玛尔特",
+    "brandEn": "MARTHE",
+    "file": "./templates/brands/brand-15.svg",
+    "w": 894,
+    "h": 469
+  },
+  {
+    "id": "brand-16",
+    "label": "珊瑚海岸",
+    "brandEn": "CORAL COAST",
+    "file": "./templates/brands/brand-16.svg",
+    "w": 564,
+    "h": 852
+  },
+  {
+    "id": "brand-17",
+    "label": "生命之地",
+    "brandEn": "VITAFIELD",
+    "file": "./templates/brands/brand-17.svg",
+    "w": 800,
+    "h": 950
+  },
+  {
+    "id": "brand-18",
+    "label": "缠梦古堡",
+    "brandEn": "DREAMBIND CASTLE",
+    "file": "./templates/brands/brand-18.svg",
+    "w": 1015,
+    "h": 1194
+  },
+  {
+    "id": "brand-19",
+    "label": "罗德厨房",
+    "brandEn": "RHODES KITCHEN",
+    "file": "./templates/brands/brand-19.svg",
+    "w": 2251,
+    "h": 1705
+  },
+  {
+    "id": "brand-20",
+    "label": "错位巡礼",
+    "brandEn": "MISALIGNED SIGHTSEER",
+    "file": "./templates/brands/brand-20.svg",
+    "w": 835,
+    "h": 1007
+  },
+  {
+    "id": "brand-21",
+    "label": "闪耀阶梯",
+    "brandEn": "SHINING STEPS",
+    "file": "./templates/brands/brand-21.svg",
+    "w": 1357,
+    "h": 834
+  },
+  {
+    "id": "brand-22",
+    "label": "雷神开拓者",
+    "brandEn": "RAYTHEAN PIONEER",
+    "file": "./templates/brands/brand-22.svg",
+    "w": 1500,
+    "h": 297.22
+  },
+  {
+    "id": "brand-23",
+    "label": "雷神推进者",
+    "brandEn": "RAYTHEAN STRIKER",
+    "file": "./templates/brands/brand-23.svg",
+    "w": 1500,
+    "h": 324.88
+  },
+  {
+    "id": "brand-24",
+    "label": "音律联觉",
+    "brandEn": "AMBIENCE SYNESTHESIA",
+    "file": "./templates/brands/brand-24.svg",
+    "w": 900,
+    "h": 1052
+  }
+]

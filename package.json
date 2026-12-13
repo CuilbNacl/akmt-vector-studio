@@ -1,0 +1,29 @@
+{
+  "name": "akmt-studio-webview2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "明日方舟矢量编辑与周边模板制作器（WebView2 轻量原生版）",
+  "scripts": {
+    "dev": "vite",
+    "build:web": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "ag-psd": "^28.1.0",
+    "fflate": "^0.8.2",
+    "fzstd": "^0.1.1",
+    "lucide-react": "^0.475.0",
+    "pdfjs-dist": "^5.4.149",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.11"
+  }
+}
