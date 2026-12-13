@@ -2,7 +2,11 @@
   <img src="assets/app-icon.png" width="128" height="128" alt="AKMT Vector Studio Icon" />
 </p>
 
-<h1 align="center">AKMT Vector Studio（明日方舟矢量编辑与模板制作器 v2.0）</h1>
+<p align="center">
+  <strong>简体中文</strong> | <a href="README_EN.md">English</a>
+</p>
+
+<h1 align="center">AKMT Vector Studio（明日方舟矢量编辑与模板制作器 v2.1）</h1>
 
 <p align="center">
   集 <strong>类 Adobe Illustrator 桌面矢量编辑器</strong>、<strong>PSD / AI → <code>.akmt</code> 模板制作器</strong> 与 <strong>内置明日方舟周边生成器（精简版 4 套默认模板 + 3D 亚克力预览）</strong> 于一体的 Windows 轻量原生桌面套件（.NET 8 + Edge WebView2）。
@@ -12,8 +16,8 @@
 
 ## 下载与运行（Windows 10 / 11 x64）
 
-1. 前往 **[Releases 页面](https://github.com/CuilbNacl/akmt-vector-studio/releases)** 下载最新压缩包 `明日方舟模板制作器-桌面版-v2.0-win-x64.zip`（已内置独立 `.NET 8` 运行时，**无需额外安装环境**，系统自带 Edge WebView2 即可运行）。
-2. 将压缩包**完整解压**到任意文件夹（保持 `明日方舟模板制作器.exe` 与同目录 `dist/` 文件夹在一起），双击 `明日方舟模板制作器.exe` 即可启动。
+1. 前往 **[Releases 页面](https://github.com/CuilbNacl/akmt-vector-studio/releases)** 下载最新压缩包 `明日方舟模板制作器-桌面版-v2.1-win-x64.zip`（已内置独立 `.NET 8` 运行时，**无需额外安装环境**，系统自带 Edge WebView2 即可运行）。
+2. 将压缩包**完整解压**到任意文件夹（保持 `明日方舟模板制作器.exe` 与同目录 `dist/` 文件夹在一起），双击 `明日方舟模板制作器.exe` 即可启动；顶部工具栏点击 **`EN / 中`** 可一键实时切换中英双语界面（含原生菜单栏）。
 3. **关于 Windows SmartScreen 提示**：由于开源个人工具未购买商业代码签名证书，首次运行若弹出「Windows 已保护你的电脑」，点击 **「更多信息」→「仍要运行」** 即可。
 
 > 若仅需纯网页版 / 浏览器离线便携版生成器，也可访问姊妹项目 👉 **[arknights-merch-generator](https://github.com/CuilbNacl/arknights-merch-generator)**（含在线 GitHub Pages 免下载体验）。

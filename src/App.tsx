@@ -437,6 +437,8 @@ export interface StudioAppProps {
   active?: boolean;
   theme?: 'dark' | 'light';
   onToggleTheme?: () => void;
+  lang?: 'zh' | 'en';
+  onToggleLang?: () => void;
   onSwitchToGenerator?: () => void;
   onSendAkmtToGenerator?: (name: string, bytes: Uint8Array) => void;
 }
@@ -445,6 +447,8 @@ export default function App({
   active = true,
   theme: externalTheme,
   onToggleTheme,
+  lang = 'zh',
+  onToggleLang,
   onSwitchToGenerator,
   onSendAkmtToGenerator,
 }: StudioAppProps = {}) {
@@ -4981,6 +4985,19 @@ export default function App({
           <button type="button" className="btn btn-sm" disabled={futureStack.length === 0} onClick={handleRedo} title="恢复 (Ctrl+Y)" style={{ padding: '4px 7px' }}>
             <Redo2 size={13} />
           </button>
+
+          {onToggleLang && (
+            <button
+              type="button"
+              className="btn btn-sm"
+              data-no-i18n="1"
+              onClick={onToggleLang}
+              title={lang === 'zh' ? 'Switch to English UI' : '切换为中文界面'}
+              style={{ padding: '4px 8px', fontWeight: 700, fontSize: 11 }}
+            >
+              {lang === 'zh' ? 'EN' : '中'}
+            </button>
+          )}
 
           <button
             type="button"

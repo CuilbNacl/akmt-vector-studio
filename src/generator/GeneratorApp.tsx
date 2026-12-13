@@ -393,6 +393,8 @@ export interface GeneratorAppProps {
   active: boolean;
   theme: 'dark' | 'light';
   onToggleTheme: () => void;
+  lang?: 'zh' | 'en';
+  onToggleLang?: () => void;
   onSwitchToStudio: () => void;
   incomingAkmt?: { name: string; bytes: Uint8Array; nonce: number } | null;
 }
@@ -401,6 +403,8 @@ export const GeneratorApp: React.FC<GeneratorAppProps> = ({
   active,
   theme,
   onToggleTheme,
+  lang = 'zh',
+  onToggleLang,
   onSwitchToStudio,
   incomingAkmt,
 }) => {
@@ -2133,6 +2137,18 @@ export const GeneratorApp: React.FC<GeneratorAppProps> = ({
             </span>
           </div>
           <div className="topbar-actions">
+            {onToggleLang && (
+              <button
+                type="button"
+                className="btn"
+                data-no-i18n="1"
+                title={lang === 'zh' ? 'Switch to English UI' : '切换为中文界面'}
+                onClick={onToggleLang}
+                style={{ fontWeight: 700 }}
+              >
+                {lang === 'zh' ? 'EN' : '中'}
+              </button>
+            )}
             <button
               className="btn"
               title={theme === 'dark' ? '切换到亮色模式' : '切换到暗色模式'}

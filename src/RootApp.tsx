@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import StudioApp from './App';
 import { GeneratorApp } from './generator/GeneratorApp';
+import { AppLang, applyAppLanguage, getSavedLang } from './i18n/bilingual';
 
 type WorkspaceMode = 'studio' | 'generator';
 
@@ -10,6 +11,7 @@ export default function RootApp() {
   const [theme, setTheme] = useState<'dark' | 'light'>(() =>
     localStorage.getItem('akmt-studio-theme') === 'light' ? 'light' : 'dark'
   );
+  const [lang, setLang] = useState<AppLang>(() => getSavedLang());
   const [incomingAkmt, setIncomingAkmt] = useState<{
     name: string;
     bytes: Uint8Array;
@@ -21,8 +23,16 @@ export default function RootApp() {
     localStorage.setItem('akmt-studio-theme', theme);
   }, [theme]);
 
+  useEffect(() => {
+    applyAppLanguage(lang);
+  }, [lang, mode, generatorMounted]);
+
   const toggleTheme = useCallback(() => {
     setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
+  }, []);
+
+  const toggleLang = useCallback(() => {
+    setLang((l) => (l === 'zh' ? 'en' : 'zh'));
   }, []);
 
   const switchToGenerator = useCallback(() => {
@@ -50,6 +60,8 @@ export default function RootApp() {
           active={mode === 'studio'}
           theme={theme}
           onToggleTheme={toggleTheme}
+          lang={lang}
+          onToggleLang={toggleLang}
           onSwitchToGenerator={switchToGenerator}
           onSendAkmtToGenerator={handleSendAkmtToGenerator}
         />
@@ -60,6 +72,8 @@ export default function RootApp() {
             active={mode === 'generator'}
             theme={theme}
             onToggleTheme={toggleTheme}
+            lang={lang}
+            onToggleLang={toggleLang}
             onSwitchToStudio={switchToStudio}
             incomingAkmt={incomingAkmt}
           />
